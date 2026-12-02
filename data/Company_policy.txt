@@ -1,0 +1,27 @@
+
+COMPANY DATA POLICY
+
+1. Employee Information
+
+Employee information must be stored securely.
+Access must be restricted to authorized personnel.
+
+2. Data Security
+
+Sensitive data must be encrypted.
+Passwords must never be stored in plain text.
+
+3. Artificial Intelligence
+
+AI systems should be monitored regularly.
+Human approval is required for high-impact decisions.
+
+4. Data Retention
+
+Business records should follow the organization's
+approved retention and deletion policies.
+
+5. Data Governance
+
+Data quality, accuracy and consistency
+must be reviewed periodically.
